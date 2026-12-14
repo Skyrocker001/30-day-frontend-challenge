@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="#" method="post">
+  <fieldset><legend>Student Details</legend>
+    <p><label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required placeholder="John Kelvin">
+  </p> 
+    
+  <p>
+    <label for="Email">Email Address</label>
+    <input type="email" id="Email" name="Email" required placeholder="Johnkelvin@gmail.com">
+  </p></fieldset>
+
+  <br><fieldset><legend>Additional Information</legend>
+  <p>
+     <label for="password">Password</label>
+     <input type="password" id="password" 
+     name="password" required minlength="6">
+  </p> 
+
+  <p>
+    <label for="DOB">Date of Birth</label>
+    <input type="date" id="DOB" name="DOB" required>
+  </p>
+
+  <p>
+    <label>Gender:</label><br>
+    <label for="Male">Male</label>
+    <input type="radio" id="Male" name="gender" value="Male" required>
+
+    <label for="Female">Female</label>
+    <input type="radio" id="Female" name="gender" value="Female">
+
+    <label for="others">Others</label>
+    <input type="radio" id="others" name="gender" value="others">
+  </p>
+  </fieldset>
+
+<br>
+<fieldset><legend>Course area</legend>
+  <label for="course">Choose course:</label>
+  <select id="course" name="course" required>
+    <option value="select" selected>select</option>
+    <option value="HTML">HTML</option>
+    <option value="CSS">CSS</option>
+    <option value="Javascript">Javascript</option>
+
+  </select>
+  </fieldset>
+
+  <br>
+  <fieldset>
+  <label for="message">Comment:</label>
+  <textarea id="message" maxlength="250" placeholder="drop us a message"></textarea>
+</fieldset>
+  
+  <label for="terms">Agreed</label>
+  <input type="checkbox" id="terms" name="terms" required>
+  
+  <br><br>
+  <button type="submit">Submit</button> <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
